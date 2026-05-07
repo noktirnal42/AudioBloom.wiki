@@ -3,43 +3,33 @@
 ## Requirements
 
 - macOS 13.0 or later
-- Xcode 16+ (for building from source)
+- Screen Recording permission for app/system audio capture
+- Microphone permission for mic/interface capture
+- Camera permission only if you want the optional live camera layer
 
-## Installation
+## Install
 
-### Download (Recommended)
+1. Download the latest DMG from [GitHub Releases](https://github.com/noktirnal42/AudioBloom/releases).
+2. Move `AudioBloom.app` into `/Applications`.
+3. Launch AudioBloom.
 
-1. Go to [Releases](https://github.com/noktirnal42/AudioBloom/releases)
-2. Download the latest `AudioBloom-x.x.dmg`
-3. Open the DMG and drag **AudioBloom** to your Applications folder
-4. On first launch, right-click → **Open** to bypass Gatekeeper (ad-hoc signed build)
+## First Run
 
-### Build from Source
+Open `Settings > Audio & FFT` and choose your source mode:
 
-```bash
-open AudioBloom.xcodeproj
-# Select "AudioBloom" scheme → My Mac → Build & Run
-```
+- `Microphone / Interface`
+- `All App Audio`
+- `Single App Audio`
 
-Or via CLI:
+If you use either app-audio mode, grant **Screen Recording** permission and relaunch the app if macOS asks you to.
 
-```bash
-xcodebuild -project AudioBloom.xcodeproj \
-  -scheme AudioBloom \
-  -configuration Release \
-  -sdk macosx \
-  CODE_SIGNING_ALLOWED=NO build
-```
+## First Visualizer Session
 
-## First Launch
+1. Pick the audio source you want.
+2. Choose the Milkdrop renderer if you want the richest preset workflow.
+3. Open the preset browser from the control bar.
+4. Import preset packs if you want your own `.milk` or `.prjm` library.
 
-1. AudioBloom opens with the visualizer and control bar
-2. The DI.FM browser opens on the left — browse stations by genre
-3. Click any station to start streaming
-4. Free 96 kbps AAC streams work without an account
+## Download
 
-## Next Steps
-
-- [Set up DI.FM premium](DI.FM-Setup) for high-quality streams
-- [Explore Metal presets](Metal-Presets) for different visual styles
-- [Learn keyboard shortcuts](Keyboard-Shortcuts)
+- [AudioBloom-3.0.1.dmg](https://github.com/noktirnal42/AudioBloom/releases/download/v3.0.1/AudioBloom-3.0.1.dmg)

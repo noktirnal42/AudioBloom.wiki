@@ -1,31 +1,27 @@
 # AudioBloom Wiki
 
-AudioBloom is a native **DI.FM internet radio player and live music visualizer** for macOS.
+AudioBloom is a native macOS audio visualizer focused on Milkdrop-style preset performance, app audio capture, and live-output workflows.
 
-## Quick Links
+## Start Here
 
 - [Getting Started](Getting-Started)
-- [DI.FM Setup](DI.FM-Setup)
-- [Metal Presets](Metal-Presets)
-- [DI.FM Browser](DI.FM-Browser)
-- [Keyboard Shortcuts](Keyboard-Shortcuts)
+- [Audio Routing and Permissions](Audio-Routing-and-Permissions)
+- [Renderers and Presets](Renderers-and-Presets)
+- [Projector, Syphon, and Camera](Projector-Syphon-and-Camera)
 - [Building from Source](Building-from-Source)
 - [Changelog](Changelog)
 
-## Features
+## Current Product Direction
 
-| Feature | Detail |
-|---|---|
-| **DI.FM Radio** | Stream all free & premium channels; auto-detects listen key for high-quality streams |
-| **DI.FM Browser** | Home, Radio Stations (genre groups), Mix Shows, Playlists (recently played), Liked Songs, Favorites |
-| **Like / Dislike** | 👍 / 👎 buttons in the control bar; liked tracks saved across sessions; dislike auto-skips |
-| **Metal Renderer** | 12 built-in visual presets including two Milkdrop ports (Prism, Disco) |
-| **Milkdrop / projectM** | Full .milk preset support via projectM; browse, import, auto-advance |
-| **AI Smart Preset** | Auto-selects Metal preset based on bass/mid/treble energy profile |
-| **FFT Display** | Four mini-spectrum styles in the control bar (Bars+Peaks, Line+Trail, Radial, Dot Matrix) |
-| **Projector Mode** | Send visualizer independently to a second monitor or TV |
-| **Multi-window** | Keyboard shortcuts for all controls; Zen mode; compact bar option |
+AudioBloom is no longer documented as a DI.FM-first player app. The app has evolved into a dedicated visualizer with:
 
-## Latest Release
+- Milkdrop / `projectM` as the reference renderer
+- built-in Metal presets as a secondary alternate renderer
+- audio routing for microphone, full system mix, or a single selected app
+- preset import, search, favorites, ratings, history, queueing, and auto-advance
+- projector workflows, optional Syphon publishing, and a live camera texture layer
+- an experimental AI / ML lab in the `AI & Video` settings tab
 
-**[v2.4](https://github.com/noktirnal42/AudioBloom/releases/tag/v2.4)** — Artwork fix, skip fix, like/dislike songs, playlists, Prism & Disco presets
+## Current Release
+
+- [v3.0.1 on GitHub Releases](https://github.com/noktirnal42/AudioBloom/releases/tag/v3.0.1)
