@@ -1,9 +1,19 @@
 # Changelog
 
+## v3.1.0 — 2026-05-12
+
+- promoted the completed Milkdrop performance shell into the public release line
+- documented Deck B, media-layer, setup, setlist, and preset workflows as stable v3.1 workflows
+- added the repeatable `./script/build_and_run.sh --soak` Milkdrop performance-soak path
+- added Control Pane semantic training logging and marker controls
+- added a repeatable `./script/build_and_run.sh --semantic-data` collection runner
+- collected the first labeled CoreML semantic dataset and tuned the compact baseline trainer defaults
+- refreshed README, GitHub Pages, and wiki branding around the current product
+
 ## v3.0.9 — 2026-05-12
 
 - fixed a startup crash path when the projectM playlist is empty
-- draw a safe idle OpenGL frame until presets are available
+- drew a safe idle OpenGL frame until presets are available
 - kept camera overlay, workspace mirror capture, and Syphon publishing alive during the idle frame
 - extended local launch verification to catch delayed startup crashes before packaging
 
@@ -22,13 +32,13 @@
 ## v3.0.0 — 2026-05-06
 
 - repositioned AudioBloom around the Milkdrop / `projectM` renderer as the primary path
-- added richer audio routing: microphone/interface, all app audio, and single-app audio
+- added microphone/interface, all-app audio, and single-app audio routing
 - added preset ratings, favorites, history, queueing, and traversal workflow improvements
 - added optional Syphon publishing from the Milkdrop renderer
 - added projector-focused HUD improvements and safer custom transitions
 - added optional live camera texture layering in the Milkdrop renderer
-- added experimental AI / ML controls in the `AI & Video` tab
+- added experimental AI / ML controls
 
 ## Older Releases
 
-See [GitHub Releases](https://github.com/noktirnal42/AudioBloom/releases) for earlier packaged versions and tags.
+See [GitHub Releases](https://github.com/noktirnal42/AudioBloom/releases) for packaged versions and tags.

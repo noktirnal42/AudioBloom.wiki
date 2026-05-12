@@ -6,7 +6,7 @@ AudioBloom currently ships with two renderer families.
 
 ### Milkdrop / projectM
 
-This is the reference renderer now. It supports:
+This is the reference renderer in v3.1.0. It supports:
 
 - importable preset libraries
 - ratings and favorites
@@ -18,6 +18,8 @@ This is the reference renderer now. It supports:
 - Syphon publishing
 - optional live camera texture layering
 - Deck B A/B staging and app-managed compositing
+- auto-advance timing surfaced in the Control Pane
+- saved setlists and preset-assistant drafts
 
 ### Metal
 
@@ -46,3 +48,5 @@ Preset libraries live in:
 ## Transitions
 
 Native `projectM` second-preset worker transitions are disabled on macOS in the current runtime because they were unstable. AudioBloom uses a safer custom transition layer instead.
+
+Transition v2 includes Dissolve, Cinematic, Psychedelic, and Beat Punch styles. Scene-aware transition timing can consume local semantic cues without putting ML or analysis work in the renderer frame path.
