@@ -3,8 +3,8 @@
 ## Requirements
 
 - macOS 13.0 or later
-- Screen Recording permission for app/system audio capture
 - Microphone permission for mic/interface capture
+- Screen & System Audio Recording permission for app/system audio capture
 - Camera permission only if you want the optional live camera layer
 
 ## Install
@@ -15,13 +15,13 @@
 
 ## First Run
 
-Open `Settings > Audio & FFT` and choose your source mode:
+Open `Settings > Setup` and choose your source mode:
 
 - `Microphone / Interface`
 - `All App Audio`
 - `Single App Audio`
 
-If you use either app-audio mode, grant **Screen Recording** permission and relaunch the app if macOS asks you to.
+If you use either app-audio mode, grant **Screen & System Audio Recording** permission and relaunch the app if macOS asks you to.
 
 ## First Visualizer Session
 
@@ -32,4 +32,4 @@ If you use either app-audio mode, grant **Screen Recording** permission and rela
 
 ## Download
 
-- [AudioBloom-3.0.1.dmg](https://github.com/noktirnal42/AudioBloom/releases/download/v3.0.1/AudioBloom-3.0.1.dmg)
+- [AudioBloom-3.0.9.dmg](https://github.com/noktirnal42/AudioBloom/releases/download/v3.0.9/AudioBloom-3.0.9.dmg)

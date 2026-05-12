@@ -17,6 +17,7 @@ This is the reference renderer now. It supports:
 - projector workflows
 - Syphon publishing
 - optional live camera texture layering
+- Deck B A/B staging and app-managed compositing
 
 ### Metal
 
@@ -34,7 +35,7 @@ With the Milkdrop renderer active, AudioBloom supports:
 - back / forward history
 - queued-next preset behavior
 - ordered, shuffled, favorites-only, and recent traversal modes
-- experimental Deck B staging
+- Deck B staging, blend, swap, and app-managed compositing
 
 Preset libraries live in:
 
