@@ -33,8 +33,7 @@ Performance notes:
 
 - Start at 60 FPS for normal Syphon workflows.
 - Lower Syphon to 30 FPS if the host VJ app or projector path stutters.
-- Metal renderer mode does not publish Syphon frames.
-- OBS Syphon input and external-display projector output were validated before the v3.1.0 release.
+- OBS Syphon input and external-display projector output were validated before the v3.1.0 release and remain part of the v3.2.0 workflow.
 
 ## Live Camera Texture Layer
 

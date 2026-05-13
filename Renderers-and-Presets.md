@@ -6,7 +6,7 @@ AudioBloom currently ships with two renderer families.
 
 ### Milkdrop / projectM
 
-This is the reference renderer in v3.1.0. It supports:
+This is the reference renderer in v3.2.0. It supports:
 
 - importable preset libraries
 - ratings and favorites
@@ -17,13 +17,11 @@ This is the reference renderer in v3.1.0. It supports:
 - projector workflows
 - Syphon publishing
 - optional live camera texture layering
-- Deck B A/B staging and app-managed compositing
+- Deck B A/B crossfading and app-managed compositing
 - auto-advance timing surfaced in the Control Pane
 - saved setlists and preset-assistant drafts
 
-### Metal
-
-The Metal renderer remains available as an alternate built-in renderer and shader playground. It is no longer the primary product direction.
+AudioBloom no longer ships the old Metal renderer path in the release build. Milkdrop / `projectM` is the product renderer.
 
 ## Milkdrop Preset Workflow
 
@@ -37,7 +35,7 @@ With the Milkdrop renderer active, AudioBloom supports:
 - back / forward history
 - queued-next preset behavior
 - ordered, shuffled, favorites-only, and recent traversal modes
-- Deck B staging, blend, swap, and app-managed compositing
+- Deck B independent navigation, per-deck gain, crossfader, blend mode, swap, and app-managed compositing
 
 Preset libraries live in:
 

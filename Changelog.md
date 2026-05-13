@@ -1,5 +1,15 @@
 # Changelog
 
+## v3.2.0 — 2026-05-12
+
+- finalized the source selector as source type plus target microphone, output, or running app
+- switched app/system capture documentation to System Audio Recording through Core Audio process taps
+- removed the screen-capture permission path for audio capture
+- added Deck B independent navigation, per-deck pre-crossfader gain, blend mode, and true A/B crossfader controls
+- moved auto-advance traversal controls into the Control Pane
+- tightened the preset browser layout and playing-preset highlight behavior
+- updated bundle identifiers and release packaging around `com.jeremymcvay.audiobloom`
+
 ## v3.1.0 — 2026-05-12
 
 - promoted the completed Milkdrop performance shell into the public release line
