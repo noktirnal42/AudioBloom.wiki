@@ -22,6 +22,7 @@ v3.2.0 promotes the stabilized Milkdrop shell, final source selector, projector/
 - [Renderers and Presets](Renderers-and-Presets)
 - [Projector, Syphon, and Camera](Projector-Syphon-and-Camera)
 - [Keyboard Shortcuts](Keyboard-Shortcuts)
+- [Third-Party Notices](Third-Party-Notices)
 - [Changelog](Changelog)
 
 ## What AudioBloom Does
