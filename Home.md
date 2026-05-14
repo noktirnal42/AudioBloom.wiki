@@ -1,17 +1,19 @@
-# AudioBloom
+# AudioBloomAI
 
-**Milkdrop-first macOS visuals for live audio, projector workflows, Syphon publishing, Deck B crossfading, and CoreML-ready semantic controls.**
+**AI-powered audio visualizer and VJ studio for macOS.**
 
 ## Current Release
 
 **AudioBloom v3.2.0** is the current public release.
 
-- [Download AudioBloom-3.2.0.dmg](https://github.com/noktirnal42/AudioBloom/releases/download/v3.2.0/AudioBloom-3.2.0.dmg)
-- [Verify AudioBloom-3.2.0.dmg.sha256](https://github.com/noktirnal42/AudioBloom/releases/download/v3.2.0/AudioBloom-3.2.0.dmg.sha256)
+- [Join the free TestFlight](https://testflight.apple.com/join/AyHQBwgR)
 - [Project site](https://noktirnal42.github.io/AudioBloom/)
-- [Release history](https://github.com/noktirnal42/AudioBloom/releases)
+- [Support](https://noktirnal42.github.io/AudioBloom/support/)
+- [Privacy Policy](https://noktirnal42.github.io/AudioBloom/privacy/)
 
-v3.2.0 promotes the stabilized Milkdrop shell, final source selector, projector/Syphon workflows, Deck B crossfader, setlists, camera media-layer controls, performance soak tooling, and first CoreML semantic-data pipeline into one coherent release.
+The App Store link on the project site currently points to Apple's App Store landing page and will be replaced with the product link after approval.
+
+v3.2.0 promotes the stabilized Milkdrop shell, final source selector, projector/Syphon workflows, Deck B crossfader, setlists, camera media-layer controls, and local experimental audio-semantics controls into one coherent release.
 
 ## Start Here
 
@@ -20,7 +22,6 @@ v3.2.0 promotes the stabilized Milkdrop shell, final source selector, projector/
 - [Renderers and Presets](Renderers-and-Presets)
 - [Projector, Syphon, and Camera](Projector-Syphon-and-Camera)
 - [Keyboard Shortcuts](Keyboard-Shortcuts)
-- [Building from Source](Building-from-Source)
 - [Changelog](Changelog)
 
 ## What AudioBloom Does
@@ -32,8 +33,10 @@ v3.2.0 promotes the stabilized Milkdrop shell, final source selector, projector/
 | Deck B crossfader | Navigate Deck B independently, set per-deck gain, blend mode, and crossfade or swap a staged second preset. |
 | External output | Drive Clean output, projector surfaces, snapshots, and Syphon hosts. |
 | Camera layer | Add optional camera texture layers with blend, mirror, rotation, and vision masks. |
-| AI lab | Collect CoreML-ready semantic features, mark labels, train/evaluate candidate models. |
+| AI lab | Use optional local semantic cues for scene-aware transition and preset experiments. |
 
 ## Product Direction
 
 AudioBloom is no longer documented as a DI.FM-first player app. It is a dedicated visualizer and performance-control shell with Milkdrop / `projectM` as the reference renderer. The current product direction prioritizes preset workflow quality, output stability, and recoverable live-performance controls.
+
+The public GitHub repository and wiki contain product information, support material, privacy information, and GitHub Pages content. Source code and internal documents are private.

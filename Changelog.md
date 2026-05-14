@@ -8,16 +8,11 @@
 - added Deck B independent navigation, per-deck pre-crossfader gain, blend mode, and true A/B crossfader controls
 - moved auto-advance traversal controls into the Control Pane
 - tightened the preset browser layout and playing-preset highlight behavior
-- updated bundle identifiers and release packaging around `com.jeremymcvay.audiobloom`
 
 ## v3.1.0 — 2026-05-12
 
 - promoted the completed Milkdrop performance shell into the public release line
 - documented Deck B, media-layer, setup, setlist, and preset workflows as stable v3.1 workflows
-- added the repeatable `./script/build_and_run.sh --soak` Milkdrop performance-soak path
-- added Control Pane semantic training logging and marker controls
-- added a repeatable `./script/build_and_run.sh --semantic-data` collection runner
-- collected the first labeled CoreML semantic dataset and tuned the compact baseline trainer defaults
 - refreshed README, GitHub Pages, and wiki branding around the current product
 
 ## v3.0.9 — 2026-05-12
@@ -49,6 +44,6 @@
 - added optional live camera texture layering in the Milkdrop renderer
 - added experimental AI / ML controls
 
-## Older Releases
+## Distribution
 
-See [GitHub Releases](https://github.com/noktirnal42/AudioBloom/releases) for packaged versions and tags.
+AudioBloomAI is now distributed through TestFlight during the current testing phase. The App Store link will be updated after approval.

@@ -3,17 +3,18 @@
 ## Requirements
 
 - macOS 13.0 or later
-- AudioBloom v3.2.0 DMG from GitHub Releases
+- AudioBloomAI from TestFlight while testing slots are available
 - Microphone permission for mic/interface capture
 - System Audio Recording permission for app/system audio capture
 - Camera permission only if you enable the optional camera media layer
 
 ## Install
 
-1. Download [AudioBloom-3.2.0.dmg](https://github.com/noktirnal42/AudioBloom/releases/download/v3.2.0/AudioBloom-3.2.0.dmg).
-2. Open the DMG.
-3. Drag `AudioBloom.app` into `/Applications`.
-4. Launch AudioBloom from `/Applications`.
+1. Join the [AudioBloomAI TestFlight](https://testflight.apple.com/join/AyHQBwgR), if testing slots are still available.
+2. Install AudioBloomAI from TestFlight.
+3. Launch AudioBloomAI.
+
+The App Store link on the project site currently points to Apple's App Store landing page and will be replaced with the product link after approval.
 
 ## First Run
 

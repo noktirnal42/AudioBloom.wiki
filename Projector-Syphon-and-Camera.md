@@ -58,7 +58,5 @@ The same workflow area includes experimental toggles for:
 - scene-aware transitions
 - semantic preset steering
 - camera vision analysis
-- CoreML semantic training row logging
-- manual semantic marker labels
 
-These are lab controls. They are useful and local, but the trained CoreML model is not bundled as a default production classifier yet.
+These are lab controls. They are useful and local, but they are not required for the core projector, Syphon, camera, or preset workflow.
